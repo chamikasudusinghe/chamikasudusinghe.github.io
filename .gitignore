@@ -1,0 +1,6 @@
+# Private workspace and local files (never published)
+.DS_Store
+CLAUDE.md
+CLAUDE.local.md
+.claude/
+.workspace/
