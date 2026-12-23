@@ -25,6 +25,12 @@
   document.addEventListener("keydown", (e) => { if (e.key === "Escape") show(false); });
   window.addEventListener("pageshow", (e) => { if (e.persisted) show(false); });
 
+  // Email: tapping it opens a new message. The address is put together here to keep it away from spam bots.
+  const mail = document.querySelector(".contact-method .email"), link = document.createElement("a");
+  link.href = "mailto:" + mail.textContent.trim().replaceAll("[DOT]", ".").replace("[AT]", "@");
+  link.append(...mail.childNodes);
+  mail.append(link);
+
   // Header: see-through over the banner, solid below it
   new IntersectionObserver(([entry]) => {
     header.classList.toggle("alt", entry.isIntersecting);

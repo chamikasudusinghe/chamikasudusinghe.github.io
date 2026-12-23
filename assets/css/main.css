@@ -4591,3 +4591,272 @@ input, select, textarea {
 		}
 
 	}
+
+/* Comfort on phones and computers */
+
+	html {
+		-webkit-text-size-adjust: 100%;
+		scroll-padding-top: 4.5em;
+	}
+
+	body.is-menu-visible {
+		overflow: hidden;
+	}
+
+	h1, h2, h3, #banner .content p {
+		text-wrap: balance;
+	}
+
+	p, .news span {
+		text-wrap: pretty;
+	}
+
+	.bio-text p {
+		-webkit-hyphens: auto;
+		hyphens: auto;
+	}
+
+	.button:active, .tiles article:active, .pager a:active {
+		opacity: 0.8;
+	}
+
+	details .less, details[open] .more {
+		display: none;
+	}
+
+	details[open] .less {
+		display: inline;
+	}
+
+	/* Page links in the header, when there is room */
+
+	#header nav.wide {
+		display: none;
+	}
+
+	@media screen and (min-width: 1100px) {
+
+		#header nav.wide {
+			display: flex;
+			padding-right: 1em;
+		}
+
+			#header nav.wide a {
+				font-size: 0.75em;
+				letter-spacing: 0.12em;
+				padding: 0 1.1em;
+			}
+
+				#header nav.wide a[aria-current] {
+					box-shadow: inset 0 -3px 0 #ffffff;
+				}
+
+		#header nav:not(.wide) {
+			display: none;
+		}
+
+	}
+
+	/* Banner and spacing */
+
+	#banner header.major {
+		margin-bottom: 1em;
+	}
+
+	.spotlights > section {
+		padding-left: max(3em, calc((100% - 65em) / 2));
+		padding-right: max(3em, calc((100% - 65em) / 2));
+	}
+
+	.spotlights.photo > section > .image {
+		background: none;
+	}
+
+	.date {
+		white-space: nowrap;
+	}
+
+	#footer .icons {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.75em;
+		justify-content: center;
+		padding: 0;
+	}
+
+		#footer .icons li {
+			padding: 0;
+		}
+
+	/* Previous and next page */
+
+	.pager {
+		display: flex;
+	}
+
+		.pager a {
+			border: 0;
+			flex: 1 1 50%;
+			font-size: 1.25em;
+			font-weight: 600;
+			padding: 1.25em max(2.4em, calc((100vw - 52em) / 2));
+			transition: filter 0.2s ease;
+		}
+
+			.pager a:hover {
+				color: #ffffff !important;
+				filter: brightness(1.15);
+			}
+
+			.pager a:focus-visible {
+				outline-offset: -6px;
+			}
+
+		.pager .next-page {
+			text-align: right;
+		}
+
+		.pager small {
+			display: block;
+			font-size: 0.6em;
+			letter-spacing: 0.15em;
+			text-transform: uppercase;
+		}
+
+		.pager .index { background: #242943; }
+		.pager .career { background: #7d560c; }
+		.pager .research { background: #5c2964; }
+		.pager .volunteering { background: #00629b; }
+		.pager .awards { background: #994c28; }
+		.pager .education { background: #126b72; }
+		.pager .travel { background: #284c81; }
+
+	@media screen and (max-width: 736px) {
+
+		.tiles article {
+			height: 8.5em;
+			padding: 0 1.5em;
+		}
+
+			.tiles article header.major {
+				margin: 0;
+			}
+
+		#main > section > .inner {
+			padding-bottom: 1em;
+			padding-top: 2.25em;
+		}
+
+			#main > section > .inner > header.major {
+				margin-bottom: 1.25em;
+			}
+
+		.spotlights > section, .spotlights > section:nth-child(2n) {
+			padding: 2em 1.5em;
+		}
+
+		.spotlights .roles {
+			list-style: none;
+			padding: 0;
+		}
+
+			.spotlights .roles li {
+				line-height: 1.45;
+				padding: 0 0 0.6em 0;
+			}
+
+				.spotlights .roles li:last-child {
+					padding-bottom: 0;
+				}
+
+			.spotlights .date {
+				display: block;
+			}
+
+		#contact > .inner > :nth-child(2n - 1) {
+			padding: 2.5em 0 0 0;
+		}
+
+		#contact .contact-method {
+			margin-bottom: 1.5em;
+		}
+
+		#footer .icons {
+			gap: 0.4em;
+		}
+
+		.pager a {
+			padding: 1.1em 1.2em;
+		}
+
+	}
+
+	/* Phone on its side: photo beside the text */
+
+	@media screen and (min-width: 560px) and (max-width: 768px) {
+
+		#banner > .inner .bio {
+			align-items: center;
+			display: flex;
+			flex-direction: row;
+			gap: 1.5em;
+			text-align: left;
+		}
+
+			#banner > .inner .bio > * {
+				margin: 0;
+			}
+
+			#banner > .inner .bio .actions {
+				justify-content: flex-start;
+			}
+
+		.bio-text h1 {
+			text-align: left;
+		}
+
+		#img {
+			width: 170px;
+		}
+
+	}
+
+	@media screen and (max-height: 480px) and (min-width: 560px) {
+
+		#menu .inner {
+			width: 32em;
+		}
+
+			#menu .inner > :first-child {
+				margin-top: 0;
+			}
+
+			#menu .inner > :last-child {
+				margin-bottom: 0;
+			}
+
+			#menu ul.links {
+				column-gap: 2em;
+				display: grid;
+				grid-template-columns: 1fr 1fr;
+			}
+
+				#menu ul.links > li > a:not(.button) {
+					line-height: 3.5em;
+				}
+
+				#menu ul.links > li:nth-child(2) > a:not(.button) {
+					border-top: 0;
+				}
+
+			#menu ul.actions.stacked {
+				display: grid;
+				gap: 1em;
+				grid-template-columns: 1fr 1fr;
+			}
+
+				#menu ul.actions.stacked li {
+					padding: 0;
+				}
+
+	}
