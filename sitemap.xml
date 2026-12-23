@@ -1,25 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="https://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://chamika.net/</loc>
-    <priority>1.0</priority>
+    <loc>https://chamikasudusinghe.net/</loc>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
-    <loc>https://chamika.net/pages/career.html</loc>
+    <loc>https://chamikasudusinghe.net/pages/career.html</loc>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
-    <loc>https://chamika.net/pages/research.html</loc>
+    <loc>https://chamikasudusinghe.net/pages/research.html</loc>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
-    <loc>https://chamika.net/pages/volunteering.html</loc>
+    <loc>https://chamikasudusinghe.net/pages/volunteering.html</loc>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
-    <loc>https://chamika.net/pages/awards.html</loc>
+    <loc>https://chamikasudusinghe.net/pages/awards.html</loc>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
-    <loc>https://chamika.net/pages/education.html</loc>
+    <loc>https://chamikasudusinghe.net/pages/education.html</loc>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
-    <loc>https://chamika.net/pages/travel.html</loc>
+    <loc>https://chamikasudusinghe.net/pages/travel.html</loc>
+    <lastmod>2026-12-23</lastmod>
   </url>
 </urlset>
