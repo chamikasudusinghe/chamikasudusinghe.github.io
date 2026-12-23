@@ -4326,6 +4326,12 @@ input, select, textarea {
 				font-size: 72px;
 			}
 
+		/* Logos with their own background color fill the card */
+		.spotlights > section > .image.full {
+			overflow: hidden;
+			padding: 0 !important;
+		}
+
 		.spotlights.photo > section > .image {
 			height: 260px;
 			padding: 0;
